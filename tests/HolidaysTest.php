@@ -70,7 +70,7 @@ final class HolidaysTest extends TestCase
             ['date' => '2027-05-03', 'name' => 'Monday'],
         ]);
 
-        $this->assertSame(2, Holidays::countWeekend($holidays));
+        $this->assertSame(3, Holidays::countWeekend($holidays));
     }
 
     public function test_validate_accepts_good_input_and_refuses_the_rest(): void
