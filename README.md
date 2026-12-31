@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/isa-sel/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** LIVE_LINK_HERE
+**Live:** https://web-lab13-holidays-a4m2.onrender.com
 
 Choose a country and a year: the page lists the public holidays, says which one is next, and counts how many fall on a weekend. IT 2001 Web Programming, Lab 13.
 
@@ -39,7 +39,7 @@ GitHub Actions runs the tests on every push to `main` and on every pull request.
 
 ### Red run (not deployed)
 
-RED_RUN_LINK_HERE
+[Run #2: Break a test on purpose](https://github.com/isa-sel/web-lab13-holidays/actions/runs/52984845173) (commit `a21d8ed`)
 
 One test was broken on purpose. The run is red, Render did not start a deploy, and `api/health.php` kept showing the previous commit.
 
